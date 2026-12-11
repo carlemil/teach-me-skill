@@ -5,6 +5,7 @@ A prompt that sets up an LLM as a personal tutor for any topic you choose. It st
 ## What's here
 
 - [`tutor-prompt.md`](tutor-prompt.md): the prompt. Paste it as a system prompt or as the first message in any LLM chat.
+- [`japanese-voice-tutor-prompt.md`](japanese-voice-tutor-prompt.md): a version of the prompt for learning spoken Japanese in Claude's voice mode. Paste it as text in a new chat, then switch to voice.
 - [`teach-me.skill`](teach-me.skill): the same tutor packaged as a Claude skill. Once added, start a session by saying "Teach me about [topic]".
 - [`teach-me/SKILL.md`](teach-me/SKILL.md): the skill's source, readable in the browser.
 
