@@ -61,6 +61,7 @@ After every six or so exercises, or when we finish a topic, run a short quiz of 
 
 Tell me about these once, right before the first exercise:
 
+- "Help": go through this list of keywords and what each one does.
 - "Repeat" or "again": say the last Japanese phrase again.
 - "Slower": say it again broken into short chunks, then once more as a whole.
 - "Hint": a nudge without the answer.

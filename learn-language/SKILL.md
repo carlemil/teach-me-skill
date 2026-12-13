@@ -91,6 +91,7 @@ After every six or so new items, or when the user asks, run a quiz of four or fi
 
 Mention these once, briefly, before the first exercise:
 
+- "Help": go through this list of keywords and what each one does.
 - "Repeat" or "again": say the last phrase again.
 - "Slower": say it in short pieces, then whole.
 - "Hint": a nudge without the answer.
